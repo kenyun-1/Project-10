@@ -1,0 +1,97 @@
+*{padding: 0;
+  margin: 0;
+  box-sizing: border-box;}
+
+body{font-family: sans-serif;
+    background-color: #FED0BB;
+    color: #8C2F39;}
+
+nav{display: flex;
+    margin-bottom: 20px;
+    justify-content: space-between;}
+
+nav ul{display: flex;
+      list-style: none;
+      gap: 20px;
+      justify-content: space-between;
+      }
+
+nav a{text-decoration: none;
+      color: #461220;}
+nav a:hover{color: #8C2F39;}
+
+header{text-align: center;
+   margin-bottom: 20px;}  
+
+h1,h2,h3{margin-bottom: 20px;
+         color: #8C2F39;
+         font-family: cursive;}
+
+.featured{text-align: center;
+         margin-bottom: 20px;}
+
+.menu{text-align: center;
+      margin-bottom: 20px;}
+
+.reviews{text-align: center;
+         margin-bottom: 20px;}
+
+button{background-color: #461220;
+       color: #FED0BB;
+       padding: 10px 20px;
+      border: none;
+      border-radius: 5px;}
+button:hover{background-color: #8C2F39;
+            color: #FED0BB;}
+
+.dishes-container{display: flex;
+                 justify-content: center;
+                 gap: 20px;
+                 flex-wrap: wrap;}
+
+.dish-card{border: 1px solid #461220;
+           padding: 20px;
+           border-radius: 5px;
+           background-color: #461220;
+          color: #FED0BB;
+          width: 150px;
+          height: 150px;
+          box-shadow: 0 0 10px rgba(0,0,0,0.1);
+          transition: 0.3s ease;
+          transform:translateY(-5px);}
+
+.menu-container{display: flex;
+               justify-content: center;
+               gap: 20px;
+               flex-wrap: wrap;}
+
+.menu-items{border: 1px solid #461122;
+           padding: 20px;
+           border-radius: 5px;
+           background-color: #461220;
+           color: #FED0BB;
+           width: 150px;
+           height: 150px;
+           box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+           transition: 0.3s ease;
+           transform: translateY(-5px);}
+
+.menu li{list-style: none;}
+
+.review-container{display: flex;
+                 justify-content: center;
+                gap: 20px;}
+
+.review-card{border: 1px solid #461122;
+                 padding: 20px;
+                 border-radius: 5px;
+                 background-color: #461220;
+                 color: #FED0BB;
+                 width: 150px;
+                 height: 150px;
+                 box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+                 transition: 0.3s ease;
+                 transform: translateY(-5px);}
+
+footer{margin-top: 20px;}
+                
